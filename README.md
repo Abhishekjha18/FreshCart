@@ -48,7 +48,7 @@ Follow these steps to set up and run the E-commerce website on your local machin
 
 1. **Clone the Repository:**
    ```sh
-   git clone https://github.com/Aaryakhandelwal/Grocery-Store-Website.git
+   git clone https://github.com/Abhishekjha18/FreshCart.git
 
 2. **Set Up a Virtual Environment:**
    ```sh
